@@ -1,0 +1,155 @@
+{
+  "fuente": "registro_operaciones_vwap_spot.csv",
+  "corte": "2026-12-15 13:51 CET (ultima vela; colector parado)",
+  "universo": "reversion de banda FX13 evaluadas (BANDA-1 compra / BANDA+1 venta), sin PENDIENTE",
+  "n": 254,
+  "dev_mediana_pips": 5.3,
+  "dev_menor_8_pips": 181,
+  "actual_pips_fijos": {
+    "A": {
+      "n": 153,
+      "pct": 60.2,
+      "R_media_aprox": -0.154,
+      "n_con_R": 153
+    },
+    "B": {
+      "n": 43,
+      "pct": 16.9,
+      "R_media_aprox": -0.369,
+      "n_con_R": 43
+    },
+    "C": {
+      "n": 58,
+      "pct": 22.8,
+      "R_media_aprox": -0.852,
+      "n_con_R": 56
+    }
+  },
+  "normalizada_dev": {
+    "A": {
+      "n": 91,
+      "pct": 35.8,
+      "R_media_aprox": 0.137,
+      "n_con_R": 91
+    },
+    "B": {
+      "n": 34,
+      "pct": 13.4,
+      "R_media_aprox": 0.561,
+      "n_con_R": 34
+    },
+    "C": {
+      "n": 129,
+      "pct": 50.8,
+      "R_media_aprox": -0.935,
+      "n_con_R": 127
+    }
+  },
+  "operables_06_22_dev_min": {
+    "n": 50,
+    "actual": {
+      "A": {
+        "n": 15,
+        "pct": 30.0,
+        "R_media_aprox": 0.569,
+        "n_con_R": 15
+      },
+      "B": {
+        "n": 13,
+        "pct": 26.0,
+        "R_media_aprox": 0.547,
+        "n_con_R": 13
+      },
+      "C": {
+        "n": 22,
+        "pct": 44.0,
+        "R_media_aprox": -0.745,
+        "n_con_R": 20
+      }
+    },
+    "normalizada": {
+      "A": {
+        "n": 11,
+        "pct": 22.0,
+        "R_media_aprox": 0.565,
+        "n_con_R": 11
+      },
+      "B": {
+        "n": 16,
+        "pct": 32.0,
+        "R_media_aprox": 0.652,
+        "n_con_R": 16
+      },
+      "C": {
+        "n": 23,
+        "pct": 46.0,
+        "R_media_aprox": -0.758,
+        "n_con_R": 21
+      }
+    }
+  },
+  "por_instrumento_n_min_8": {
+    "AUD/JPY": {
+      "n": 24,
+      "dev_mediana_pips": 7.0,
+      "pct_A_actual": 62,
+      "pct_A_normalizada": 46
+    },
+    "EUR/AUD": {
+      "n": 36,
+      "dev_mediana_pips": 6.9,
+      "pct_A_actual": 58,
+      "pct_A_normalizada": 25
+    },
+    "EUR/USD": {
+      "n": 10,
+      "dev_mediana_pips": 1.7,
+      "pct_A_actual": 80,
+      "pct_A_normalizada": 30
+    },
+    "GBP/AUD": {
+      "n": 41,
+      "dev_mediana_pips": 7.7,
+      "pct_A_actual": 51,
+      "pct_A_normalizada": 34
+    },
+    "GBP/CAD": {
+      "n": 24,
+      "dev_mediana_pips": 3.7,
+      "pct_A_actual": 42,
+      "pct_A_normalizada": 25
+    },
+    "GBP/JPY": {
+      "n": 48,
+      "dev_mediana_pips": 7.9,
+      "pct_A_actual": 67,
+      "pct_A_normalizada": 44
+    },
+    "GBP/USD": {
+      "n": 11,
+      "dev_mediana_pips": 2.5,
+      "pct_A_actual": 73,
+      "pct_A_normalizada": 36
+    },
+    "USD/CAD": {
+      "n": 15,
+      "dev_mediana_pips": 4.8,
+      "pct_A_actual": 60,
+      "pct_A_normalizada": 40
+    },
+    "USD/CHF": {
+      "n": 13,
+      "dev_mediana_pips": 5.0,
+      "pct_A_actual": 31,
+      "pct_A_normalizada": 8
+    },
+    "USD/JPY": {
+      "n": 13,
+      "dev_mediana_pips": 3.0,
+      "pct_A_actual": 85,
+      "pct_A_normalizada": 62
+    }
+  },
+  "metodo_R": "aprox desde el registro: stop 1xdev si MAE>=dev => -1R; si llega al VWAP => (distancia-spread estimado)/dev; timeout sin precio de salida excluido de R",
+  "spread": "estimado del simulador Fase 0, sustituir por spread real del broker: DATO PENDIENTE"
+}

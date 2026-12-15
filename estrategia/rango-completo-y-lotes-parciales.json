@@ -1,0 +1,643 @@
+{
+ "corte": "2026-12-15 13:51 CET, colector parado",
+ "n": 28,
+ "rango_completo": {
+  "global": {
+   "n": 28,
+   "completa_%": 42.9,
+   "llega_vwap_%": 53.6,
+   "t_a_vwap_completadas": {
+    "n": 12,
+    "mediana": 14.5,
+    "media": 28.7,
+    "p25": 9,
+    "p75": 44,
+    "min": 5,
+    "max": 98
+   },
+   "t_vwap_a_banda": {
+    "n": 12,
+    "mediana": 38.0,
+    "media": 39.8,
+    "p25": 19,
+    "p75": 55,
+    "min": 4,
+    "max": 94
+   },
+   "t_total": {
+    "n": 12,
+    "mediana": 64.5,
+    "media": 68.5,
+    "p25": 47,
+    "p75": 87,
+    "min": 21,
+    "max": 168
+   },
+   "t_a_vwap_todas_las_que_llegan": {
+    "n": 15,
+    "mediana": 16,
+    "media": 35.2,
+    "p25": 9,
+    "p75": 48,
+    "min": 5,
+    "max": 111
+   }
+  },
+  "por_direccion": {
+   "positiva_a_negativa_BANDA+1_VENTA": {
+    "n": 19,
+    "completa_%": 36.8,
+    "llega_vwap_%": 47.4,
+    "t_a_vwap_completadas": {
+     "n": 7,
+     "mediana": 32,
+     "media": 28.9,
+     "p25": 9,
+     "p75": 44,
+     "min": 5,
+     "max": 55
+    },
+    "t_vwap_a_banda": {
+     "n": 7,
+     "mediana": 19,
+     "media": 26,
+     "p25": 14,
+     "p75": 38,
+     "min": 4,
+     "max": 55
+    },
+    "t_total": {
+     "n": 7,
+     "mediana": 60,
+     "media": 54.9,
+     "p25": 48,
+     "p75": 69,
+     "min": 21,
+     "max": 88
+    },
+    "t_a_vwap_todas_las_que_llegan": {
+     "n": 9,
+     "mediana": 32,
+     "media": 30.6,
+     "p25": 9,
+     "p75": 48,
+     "min": 5,
+     "max": 65
+    }
+   },
+   "negativa_a_positiva_BANDA-1_COMPRA": {
+    "n": 9,
+    "completa_%": 55.6,
+    "llega_vwap_%": 66.7,
+    "t_a_vwap_completadas": {
+     "n": 5,
+     "mediana": 13,
+     "media": 28.4,
+     "p25": 9,
+     "p75": 16,
+     "min": 6,
+     "max": 98
+    },
+    "t_vwap_a_banda": {
+     "n": 5,
+     "mediana": 70,
+     "media": 59.2,
+     "p25": 38,
+     "p75": 74,
+     "min": 20,
+     "max": 94
+    },
+    "t_total": {
+     "n": 5,
+     "mediana": 87,
+     "media": 87.6,
+     "p25": 47,
+     "p75": 110,
+     "min": 26,
+     "max": 168
+    },
+    "t_a_vwap_todas_las_que_llegan": {
+     "n": 6,
+     "mediana": 14.5,
+     "media": 42.2,
+     "p25": 9,
+     "p75": 98,
+     "min": 6,
+     "max": 111
+    }
+   }
+  },
+  "por_divisa": {
+   "AUD/JPY": {
+    "n": 3,
+    "completa_%": 100.0,
+    "llega_vwap_%": 100.0,
+    "t_a_vwap_completadas": {
+     "n": 3,
+     "mediana": 48,
+     "media": 59.3,
+     "p25": 32,
+     "p75": 98,
+     "min": 32,
+     "max": 98
+    },
+    "t_vwap_a_banda": {
+     "n": 3,
+     "mediana": 40,
+     "media": 49.3,
+     "p25": 38,
+     "p75": 70,
+     "min": 38,
+     "max": 70
+    },
+    "t_total": {
+     "n": 3,
+     "mediana": 88,
+     "media": 108.7,
+     "p25": 70,
+     "p75": 168,
+     "min": 70,
+     "max": 168
+    },
+    "t_a_vwap_todas_las_que_llegan": {
+     "n": 3,
+     "mediana": 48,
+     "media": 59.3,
+     "p25": 32,
+     "p75": 98,
+     "min": 32,
+     "max": 98
+    }
+   },
+   "EUR/AUD": {
+    "n": 5,
+    "completa_%": 20.0,
+    "llega_vwap_%": 20.0,
+    "t_a_vwap_completadas": {
+     "n": 1,
+     "mediana": 13,
+     "media": 13,
+     "p25": 13,
+     "p75": 13,
+     "min": 13,
+     "max": 13
+    },
+    "t_vwap_a_banda": {
+     "n": 1,
+     "mediana": 74,
+     "media": 74,
+     "p25": 74,
+     "p75": 74,
+     "min": 74,
+     "max": 74
+    },
+    "t_total": {
+     "n": 1,
+     "mediana": 87,
+     "media": 87,
+     "p25": 87,
+     "p75": 87,
+     "min": 87,
+     "max": 87
+    },
+    "t_a_vwap_todas_las_que_llegan": {
+     "n": 1,
+     "mediana": 13,
+     "media": 13,
+     "p25": 13,
+     "p75": 13,
+     "min": 13,
+     "max": 13
+    }
+   },
+   "EUR/USD": {
+    "n": 1,
+    "completa_%": 0.0,
+    "llega_vwap_%": 0.0,
+    "t_a_vwap_completadas": {
+     "n": 0,
+     "mediana": null,
+     "media": null,
+     "p25": null,
+     "p75": null,
+     "min": null,
+     "max": null
+    },
+    "t_vwap_a_banda": {
+     "n": 0,
+     "mediana": null,
+     "media": null,
+     "p25": null,
+     "p75": null,
+     "min": null,
+     "max": null
+    },
+    "t_total": {
+     "n": 0,
+     "mediana": null,
+     "media": null,
+     "p25": null,
+     "p75": null,
+     "min": null,
+     "max": null
+    },
+    "t_a_vwap_todas_las_que_llegan": {
+     "n": 0,
+     "mediana": null,
+     "media": null,
+     "p25": null,
+     "p75": null,
+     "min": null,
+     "max": null
+    }
+   },
+   "GBP/AUD": {
+    "n": 3,
+    "completa_%": 33.3,
+    "llega_vwap_%": 66.7,
+    "t_a_vwap_completadas": {
+     "n": 1,
+     "mediana": 16,
+     "media": 16,
+     "p25": 16,
+     "p75": 16,
+     "min": 16,
+     "max": 16
+    },
+    "t_vwap_a_banda": {
+     "n": 1,
+     "mediana": 94,
+     "media": 94,
+     "p25": 94,
+     "p75": 94,
+     "min": 94,
+     "max": 94
+    },
+    "t_total": {
+     "n": 1,
+     "mediana": 110,
+     "media": 110,
+     "p25": 110,
+     "p75": 110,
+     "min": 110,
+     "max": 110
+    },
+    "t_a_vwap_todas_las_que_llegan": {
+     "n": 2,
+     "mediana": 40.5,
+     "media": 40.5,
+     "p25": 16,
+     "p75": 65,
+     "min": 16,
+     "max": 65
+    }
+   },
+   "GBP/CAD": {
+    "n": 4,
+    "completa_%": 75.0,
+    "llega_vwap_%": 75.0,
+    "t_a_vwap_completadas": {
+     "n": 3,
+     "mediana": 44,
+     "media": 35,
+     "p25": 6,
+     "p75": 55,
+     "min": 6,
+     "max": 55
+    },
+    "t_vwap_a_banda": {
+     "n": 3,
+     "mediana": 14,
+     "media": 12.7,
+     "p25": 4,
+     "p75": 20,
+     "min": 4,
+     "max": 20
+    },
+    "t_total": {
+     "n": 3,
+     "mediana": 48,
+     "media": 47.7,
+     "p25": 26,
+     "p75": 69,
+     "min": 26,
+     "max": 69
+    },
+    "t_a_vwap_todas_las_que_llegan": {
+     "n": 3,
+     "mediana": 44,
+     "media": 35,
+     "p25": 6,
+     "p75": 55,
+     "min": 6,
+     "max": 55
+    }
+   },
+   "GBP/JPY": {
+    "n": 7,
+    "completa_%": 57.1,
+    "llega_vwap_%": 85.7,
+    "t_a_vwap_completadas": {
+     "n": 4,
+     "mediana": 9.0,
+     "media": 8,
+     "p25": 9,
+     "p75": 9,
+     "min": 5,
+     "max": 9
+    },
+    "t_vwap_a_banda": {
+     "n": 4,
+     "mediana": 28.5,
+     "media": 31,
+     "p25": 19,
+     "p75": 38,
+     "min": 12,
+     "max": 55
+    },
+    "t_total": {
+     "n": 4,
+     "mediana": 37.5,
+     "media": 39,
+     "p25": 28,
+     "p75": 47,
+     "min": 21,
+     "max": 60
+    },
+    "t_a_vwap_todas_las_que_llegan": {
+     "n": 6,
+     "mediana": 9.0,
+     "media": 25.2,
+     "p25": 8,
+     "p75": 9,
+     "min": 5,
+     "max": 111
+    }
+   },
+   "GBP/USD": {
+    "n": 1,
+    "completa_%": 0.0,
+    "llega_vwap_%": 0.0,
+    "t_a_vwap_completadas": {
+     "n": 0,
+     "mediana": null,
+     "media": null,
+     "p25": null,
+     "p75": null,
+     "min": null,
+     "max": null
+    },
+    "t_vwap_a_banda": {
+     "n": 0,
+     "mediana": null,
+     "media": null,
+     "p25": null,
+     "p75": null,
+     "min": null,
+     "max": null
+    },
+    "t_total": {
+     "n": 0,
+     "mediana": null,
+     "media": null,
+     "p25": null,
+     "p75": null,
+     "min": null,
+     "max": null
+    },
+    "t_a_vwap_todas_las_que_llegan": {
+     "n": 0,
+     "mediana": null,
+     "media": null,
+     "p25": null,
+     "p75": null,
+     "min": null,
+     "max": null
+    }
+   },
+   "USD/CAD": {
+    "n": 1,
+    "completa_%": 0.0,
+    "llega_vwap_%": 0.0,
+    "t_a_vwap_completadas": {
+     "n": 0,
+     "mediana": null,
+     "media": null,
+     "p25": null,
+     "p75": null,
+     "min": null,
+     "max": null
+    },
+    "t_vwap_a_banda": {
+     "n": 0,
+     "mediana": null,
+     "media": null,
+     "p25": null,
+     "p75": null,
+     "min": null,
+     "max": null
+    },
+    "t_total": {
+     "n": 0,
+     "mediana": null,
+     "media": null,
+     "p25": null,
+     "p75": null,
+     "min": null,
+     "max": null
+    },
+    "t_a_vwap_todas_las_que_llegan": {
+     "n": 0,
+     "mediana": null,
+     "media": null,
+     "p25": null,
+     "p75": null,
+     "min": null,
+     "max": null
+    }
+   },
+   "USD/CHF": {
+    "n": 2,
+    "completa_%": 0.0,
+    "llega_vwap_%": 0.0,
+    "t_a_vwap_completadas": {
+     "n": 0,
+     "mediana": null,
+     "media": null,
+     "p25": null,
+     "p75": null,
+     "min": null,
+     "max": null
+    },
+    "t_vwap_a_banda": {
+     "n": 0,
+     "mediana": null,
+     "media": null,
+     "p25": null,
+     "p75": null,
+     "min": null,
+     "max": null
+    },
+    "t_total": {
+     "n": 0,
+     "mediana": null,
+     "media": null,
+     "p25": null,
+     "p75": null,
+     "min": null,
+     "max": null
+    },
+    "t_a_vwap_todas_las_que_llegan": {
+     "n": 0,
+     "mediana": null,
+     "media": null,
+     "p25": null,
+     "p75": null,
+     "min": null,
+     "max": null
+    }
+   },
+   "USD/JPY": {
+    "n": 1,
+    "completa_%": 0.0,
+    "llega_vwap_%": 0.0,
+    "t_a_vwap_completadas": {
+     "n": 0,
+     "mediana": null,
+     "media": null,
+     "p25": null,
+     "p75": null,
+     "min": null,
+     "max": null
+    },
+    "t_vwap_a_banda": {
+     "n": 0,
+     "mediana": null,
+     "media": null,
+     "p25": null,
+     "p75": null,
+     "min": null,
+     "max": null
+    },
+    "t_total": {
+     "n": 0,
+     "mediana": null,
+     "media": null,
+     "p25": null,
+     "p75": null,
+     "min": null,
+     "max": null
+    },
+    "t_a_vwap_todas_las_que_llegan": {
+     "n": 0,
+     "mediana": null,
+     "media": null,
+     "p25": null,
+     "p75": null,
+     "min": null,
+     "max": null
+    }
+   }
+  }
+ },
+ "toca_desviacion_a_vwap": {
+  "global": {
+   "n": 15,
+   "mediana": 16,
+   "media": 35.2,
+   "p25": 9,
+   "p75": 48,
+   "min": 5,
+   "max": 111
+  },
+  "llega_%": 53.6,
+  "por_direccion": {
+   "positiva_a_negativa_BANDA+1_VENTA": {
+    "llega_%": 47.4,
+    "tiempos": {
+     "n": 9,
+     "mediana": 32,
+     "media": 30.6,
+     "p25": 9,
+     "p75": 48,
+     "min": 5,
+     "max": 65
+    }
+   },
+   "negativa_a_positiva_BANDA-1_COMPRA": {
+    "llega_%": 66.7,
+    "tiempos": {
+     "n": 6,
+     "mediana": 14.5,
+     "media": 42.2,
+     "p25": 9,
+     "p75": 98,
+     "min": 6,
+     "max": 111
+    }
+   }
+  }
+ },
+ "esquemas_lotes_mismo_riesgo_total": {
+  "1_lote_todo_banda": {
+   "esperanza_R": 0.174,
+   "total_R": 4.87,
+   "profit_factor": 1.32,
+   "drawdown_R": 9.94,
+   "winrate_neto_%": 50.0,
+   "peor_R": -1.19,
+   "mejor_R": 1.78,
+   "minutos_hasta_ultima_pata_mediana": 64.5,
+   "al_menos_una_pata_cobra_%": 50.0,
+   "exposicion_ponderada_min_mediana": 64.5
+  },
+  "2_lotes_1vwap_1banda": {
+   "esperanza_R": 0.078,
+   "total_R": 2.19,
+   "profit_factor": 1.18,
+   "drawdown_R": 8.75,
+   "winrate_neto_%": 50.0,
+   "peor_R": -1.19,
+   "mejor_R": 1.39,
+   "minutos_hasta_ultima_pata_mediana": 64.5,
+   "al_menos_una_pata_cobra_%": 60.7,
+   "exposicion_ponderada_min_mediana": 51.5
+  },
+  "3_lotes_1vwap_2banda": {
+   "esperanza_R": 0.11,
+   "total_R": 3.08,
+   "profit_factor": 1.23,
+   "drawdown_R": 9.15,
+   "winrate_neto_%": 50.0,
+   "peor_R": -1.19,
+   "mejor_R": 1.51,
+   "minutos_hasta_ultima_pata_mediana": 64.5,
+   "al_menos_una_pata_cobra_%": 60.7,
+   "exposicion_ponderada_min_mediana": 54.7
+  },
+  "3_lotes_2vwap_1banda": {
+   "esperanza_R": 0.046,
+   "total_R": 1.29,
+   "profit_factor": 1.11,
+   "drawdown_R": 8.35,
+   "winrate_neto_%": 53.6,
+   "peor_R": -1.19,
+   "mejor_R": 1.29,
+   "minutos_hasta_ultima_pata_mediana": 64.5,
+   "al_menos_una_pata_cobra_%": 60.7,
+   "exposicion_ponderada_min_mediana": 46.3
+  },
+  "todo_vwap": {
+   "esperanza_R": -0.018,
+   "total_R": -0.49,
+   "profit_factor": 0.96,
+   "drawdown_R": 8.07,
+   "winrate_neto_%": 60.7,
+   "peor_R": -1.19,
+   "mejor_R": 1.16,
+   "minutos_hasta_ultima_pata_mediana": 41.0,
+   "al_menos_una_pata_cobra_%": 60.7,
+   "exposicion_ponderada_min_mediana": 41.0
+  }
+ }
+}

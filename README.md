@@ -26,6 +26,13 @@ La calidad A/B/C viene del registro: A llegó al VWAP rápido y limpio,
 B intermedio, C lento o con excursión adversa. VWAP Lab lee y compara;
 no da señales ni recomendaciones de operar.
 
+## Estrategia
+
+En [`estrategia/`](estrategia/) está la investigación en papel que usa
+este registro: plan por fases, travesía banda a banda, lotes parciales,
+redefinición de la calidad A/B/C y el simulador de la Fase 0. Es
+investigación, no consejo de inversión.
+
 ## Formato esperado
 
 ```csv

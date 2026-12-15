@@ -1,0 +1,1604 @@
+{
+ "corte_datos_cet": "2026-12-15 13:51",
+ "ventana": "2026-12-13 23:01 a corte (M1 local)",
+ "n_entradas_pareadas": 28,
+ "abiertas_excluidas": 5,
+ "global": {
+  "n": 28,
+  "completa_%": 42.9,
+  "llega_vwap_%": 53.6,
+  "t_banda_vwap_med": 16,
+  "t_vwap_banda_med": 38.0,
+  "t_total_med": 64.5,
+  "rango_pips_med": 20.1,
+  "rango_dev_med": 1.8,
+  "mae_pips_med": 10.8,
+  "mae_dev_med": 0.9,
+  "tras_vwap_no_completa_%": 20.0,
+  "tras_vwap_recruza_%": 46.7,
+  "esperanza_banda_R": 0.174
+ },
+ "salidas": {
+  "vwap_central": {
+   "n": 28,
+   "esperanza_R": -0.018,
+   "total_R": -0.49,
+   "winrate_%": 60.7,
+   "profit_factor": 0.96,
+   "drawdown_R": 8.07,
+   "minutos_mediana": 41.0,
+   "minutos_media": 60.571
+  },
+  "banda_opuesta": {
+   "n": 28,
+   "esperanza_R": 0.174,
+   "total_R": 4.87,
+   "winrate_%": 50.0,
+   "profit_factor": 1.32,
+   "drawdown_R": 9.94,
+   "minutos_mediana": 64.5,
+   "minutos_media": 85.143
+  },
+  "parcial_mitad": {
+   "n": 28,
+   "esperanza_R": 0.078,
+   "total_R": 2.18,
+   "winrate_%": 50.0,
+   "profit_factor": 1.18,
+   "drawdown_R": 8.75,
+   "minutos_mediana": 64.5,
+   "minutos_media": 85.143
+  }
+ },
+ "por_divisa": {
+  "EUR/USD": {
+   "n": 1,
+   "completa_%": 0.0,
+   "llega_vwap_%": 0.0,
+   "t_banda_vwap_med": null,
+   "t_vwap_banda_med": null,
+   "t_total_med": null,
+   "rango_pips_med": null,
+   "rango_dev_med": null,
+   "mae_pips_med": 12.6,
+   "mae_dev_med": 1.1,
+   "tras_vwap_no_completa_%": null,
+   "tras_vwap_recruza_%": null,
+   "esperanza_banda_R": -1.083
+  },
+  "GBP/USD": {
+   "n": 1,
+   "completa_%": 0.0,
+   "llega_vwap_%": 0.0,
+   "t_banda_vwap_med": null,
+   "t_vwap_banda_med": null,
+   "t_total_med": null,
+   "rango_pips_med": null,
+   "rango_dev_med": null,
+   "mae_pips_med": 14.1,
+   "mae_dev_med": 1.1,
+   "tras_vwap_no_completa_%": null,
+   "tras_vwap_recruza_%": null,
+   "esperanza_banda_R": -1.098
+  },
+  "USD/JPY": {
+   "n": 1,
+   "completa_%": 0.0,
+   "llega_vwap_%": 0.0,
+   "t_banda_vwap_med": null,
+   "t_vwap_banda_med": null,
+   "t_total_med": null,
+   "rango_pips_med": null,
+   "rango_dev_med": null,
+   "mae_pips_med": 11.4,
+   "mae_dev_med": 0.5,
+   "tras_vwap_no_completa_%": null,
+   "tras_vwap_recruza_%": null,
+   "esperanza_banda_R": 0.274
+  },
+  "USD/CHF": {
+   "n": 2,
+   "completa_%": 0.0,
+   "llega_vwap_%": 0.0,
+   "t_banda_vwap_med": null,
+   "t_vwap_banda_med": null,
+   "t_total_med": null,
+   "rango_pips_med": null,
+   "rango_dev_med": null,
+   "mae_pips_med": 6.2,
+   "mae_dev_med": 0.7,
+   "tras_vwap_no_completa_%": null,
+   "tras_vwap_recruza_%": null,
+   "esperanza_banda_R": -0.574
+  },
+  "AUD/USD": {
+   "n": 0,
+   "completa_%": null,
+   "llega_vwap_%": null,
+   "t_banda_vwap_med": null,
+   "t_vwap_banda_med": null,
+   "t_total_med": null,
+   "rango_pips_med": null,
+   "rango_dev_med": null,
+   "mae_pips_med": null,
+   "mae_dev_med": null,
+   "tras_vwap_no_completa_%": null,
+   "tras_vwap_recruza_%": null,
+   "esperanza_banda_R": null
+  },
+  "NZD/USD": {
+   "n": 0,
+   "completa_%": null,
+   "llega_vwap_%": null,
+   "t_banda_vwap_med": null,
+   "t_vwap_banda_med": null,
+   "t_total_med": null,
+   "rango_pips_med": null,
+   "rango_dev_med": null,
+   "mae_pips_med": null,
+   "mae_dev_med": null,
+   "tras_vwap_no_completa_%": null,
+   "tras_vwap_recruza_%": null,
+   "esperanza_banda_R": null
+  },
+  "USD/CAD": {
+   "n": 1,
+   "completa_%": 0.0,
+   "llega_vwap_%": 0.0,
+   "t_banda_vwap_med": null,
+   "t_vwap_banda_med": null,
+   "t_total_med": null,
+   "rango_pips_med": null,
+   "rango_dev_med": null,
+   "mae_pips_med": 9.1,
+   "mae_dev_med": 0.4,
+   "tras_vwap_no_completa_%": null,
+   "tras_vwap_recruza_%": null,
+   "esperanza_banda_R": 0.052
+  },
+  "EUR/GBP": {
+   "n": 0,
+   "completa_%": null,
+   "llega_vwap_%": null,
+   "t_banda_vwap_med": null,
+   "t_vwap_banda_med": null,
+   "t_total_med": null,
+   "rango_pips_med": null,
+   "rango_dev_med": null,
+   "mae_pips_med": null,
+   "mae_dev_med": null,
+   "tras_vwap_no_completa_%": null,
+   "tras_vwap_recruza_%": null,
+   "esperanza_banda_R": null
+  },
+  "EUR/AUD": {
+   "n": 5,
+   "completa_%": 20.0,
+   "llega_vwap_%": 20.0,
+   "t_banda_vwap_med": 13,
+   "t_vwap_banda_med": 74,
+   "t_total_med": 87,
+   "rango_pips_med": 30.8,
+   "rango_dev_med": 1.9,
+   "mae_pips_med": 13.0,
+   "mae_dev_med": 1.1,
+   "tras_vwap_no_completa_%": 0.0,
+   "tras_vwap_recruza_%": 0.0,
+   "esperanza_banda_R": -0.569
+  },
+  "GBP/AUD": {
+   "n": 3,
+   "completa_%": 33.3,
+   "llega_vwap_%": 66.7,
+   "t_banda_vwap_med": 40.5,
+   "t_vwap_banda_med": 94,
+   "t_total_med": 110,
+   "rango_pips_med": 42.4,
+   "rango_dev_med": 1.9,
+   "mae_pips_med": 13.9,
+   "mae_dev_med": 1.0,
+   "tras_vwap_no_completa_%": 50.0,
+   "tras_vwap_recruza_%": 100.0,
+   "esperanza_banda_R": -0.197
+  },
+  "GBP/CAD": {
+   "n": 4,
+   "completa_%": 75.0,
+   "llega_vwap_%": 75.0,
+   "t_banda_vwap_med": 44,
+   "t_vwap_banda_med": 14,
+   "t_total_med": 48,
+   "rango_pips_med": 23.9,
+   "rango_dev_med": 1.9,
+   "mae_pips_med": 11.1,
+   "mae_dev_med": 0.9,
+   "tras_vwap_no_completa_%": 0.0,
+   "tras_vwap_recruza_%": 0.0,
+   "esperanza_banda_R": 0.864
+  },
+  "GBP/JPY": {
+   "n": 7,
+   "completa_%": 57.1,
+   "llega_vwap_%": 85.7,
+   "t_banda_vwap_med": 9.0,
+   "t_vwap_banda_med": 28.5,
+   "t_total_med": 37.5,
+   "rango_pips_med": 20.1,
+   "rango_dev_med": 1.8,
+   "mae_pips_med": 7.0,
+   "mae_dev_med": 0.6,
+   "tras_vwap_no_completa_%": 33.3,
+   "tras_vwap_recruza_%": 66.7,
+   "esperanza_banda_R": 0.43
+  },
+  "AUD/JPY": {
+   "n": 3,
+   "completa_%": 100.0,
+   "llega_vwap_%": 100.0,
+   "t_banda_vwap_med": 48,
+   "t_vwap_banda_med": 40,
+   "t_total_med": 88,
+   "rango_pips_med": 18.1,
+   "rango_dev_med": 1.8,
+   "mae_pips_med": 3.1,
+   "mae_dev_med": 0.3,
+   "tras_vwap_no_completa_%": 0.0,
+   "tras_vwap_recruza_%": 33.3,
+   "esperanza_banda_R": 1.613
+  }
+ },
+ "salidas_por_divisa": {
+  "EUR/USD": {
+   "vwap": {
+    "n": 1,
+    "esperanza_R": -1.083,
+    "total_R": -1.08,
+    "winrate_%": 0.0,
+    "profit_factor": 0.0,
+    "drawdown_R": 1.08,
+    "minutos_mediana": 52,
+    "minutos_media": 52
+   },
+   "banda": {
+    "n": 1,
+    "esperanza_R": -1.083,
+    "total_R": -1.08,
+    "winrate_%": 0.0,
+    "profit_factor": 0.0,
+    "drawdown_R": 1.08,
+    "minutos_mediana": 52,
+    "minutos_media": 52
+   },
+   "parcial": {
+    "n": 1,
+    "esperanza_R": -1.083,
+    "total_R": -1.08,
+    "winrate_%": 0.0,
+    "profit_factor": 0.0,
+    "drawdown_R": 1.08,
+    "minutos_mediana": 52,
+    "minutos_media": 52
+   }
+  },
+  "GBP/USD": {
+   "vwap": {
+    "n": 1,
+    "esperanza_R": -1.098,
+    "total_R": -1.1,
+    "winrate_%": 0.0,
+    "profit_factor": 0.0,
+    "drawdown_R": 1.1,
+    "minutos_mediana": 38,
+    "minutos_media": 38
+   },
+   "banda": {
+    "n": 1,
+    "esperanza_R": -1.098,
+    "total_R": -1.1,
+    "winrate_%": 0.0,
+    "profit_factor": 0.0,
+    "drawdown_R": 1.1,
+    "minutos_mediana": 38,
+    "minutos_media": 38
+   },
+   "parcial": {
+    "n": 1,
+    "esperanza_R": -1.098,
+    "total_R": -1.1,
+    "winrate_%": 0.0,
+    "profit_factor": 0.0,
+    "drawdown_R": 1.1,
+    "minutos_mediana": 38,
+    "minutos_media": 38
+   }
+  },
+  "USD/JPY": {
+   "vwap": {
+    "n": 1,
+    "esperanza_R": 0.274,
+    "total_R": 0.27,
+    "winrate_%": 100.0,
+    "profit_factor": null,
+    "drawdown_R": 0.0,
+    "minutos_mediana": 240,
+    "minutos_media": 240
+   },
+   "banda": {
+    "n": 1,
+    "esperanza_R": 0.274,
+    "total_R": 0.27,
+    "winrate_%": 100.0,
+    "profit_factor": null,
+    "drawdown_R": 0.0,
+    "minutos_mediana": 240,
+    "minutos_media": 240
+   },
+   "parcial": {
+    "n": 1,
+    "esperanza_R": 0.274,
+    "total_R": 0.27,
+    "winrate_%": 100.0,
+    "profit_factor": null,
+    "drawdown_R": 0.0,
+    "minutos_mediana": 240,
+    "minutos_media": 240
+   }
+  },
+  "USD/CHF": {
+   "vwap": {
+    "n": 2,
+    "esperanza_R": -0.574,
+    "total_R": -1.15,
+    "winrate_%": 0.0,
+    "profit_factor": 0.0,
+    "drawdown_R": 1.15,
+    "minutos_mediana": 72.0,
+    "minutos_media": 72
+   },
+   "banda": {
+    "n": 2,
+    "esperanza_R": -0.574,
+    "total_R": -1.15,
+    "winrate_%": 0.0,
+    "profit_factor": 0.0,
+    "drawdown_R": 1.15,
+    "minutos_mediana": 72.0,
+    "minutos_media": 72
+   },
+   "parcial": {
+    "n": 2,
+    "esperanza_R": -0.574,
+    "total_R": -1.15,
+    "winrate_%": 0.0,
+    "profit_factor": 0.0,
+    "drawdown_R": 1.15,
+    "minutos_mediana": 72.0,
+    "minutos_media": 72
+   }
+  },
+  "AUD/USD": {},
+  "NZD/USD": {},
+  "USD/CAD": {
+   "vwap": {
+    "n": 1,
+    "esperanza_R": 0.052,
+    "total_R": 0.05,
+    "winrate_%": 100.0,
+    "profit_factor": null,
+    "drawdown_R": 0.0,
+    "minutos_mediana": 240,
+    "minutos_media": 240
+   },
+   "banda": {
+    "n": 1,
+    "esperanza_R": 0.052,
+    "total_R": 0.05,
+    "winrate_%": 100.0,
+    "profit_factor": null,
+    "drawdown_R": 0.0,
+    "minutos_mediana": 240,
+    "minutos_media": 240
+   },
+   "parcial": {
+    "n": 1,
+    "esperanza_R": 0.052,
+    "total_R": 0.05,
+    "winrate_%": 100.0,
+    "profit_factor": null,
+    "drawdown_R": 0.0,
+    "minutos_mediana": 240,
+    "minutos_media": 240
+   }
+  },
+  "EUR/GBP": {},
+  "EUR/AUD": {
+   "vwap": {
+    "n": 5,
+    "esperanza_R": -0.764,
+    "total_R": -3.82,
+    "winrate_%": 20.0,
+    "profit_factor": 0.17,
+    "drawdown_R": 3.82,
+    "minutos_mediana": 52,
+    "minutos_media": 56.2
+   },
+   "banda": {
+    "n": 5,
+    "esperanza_R": -0.569,
+    "total_R": -2.85,
+    "winrate_%": 20.0,
+    "profit_factor": 0.38,
+    "drawdown_R": 3.49,
+    "minutos_mediana": 58,
+    "minutos_media": 71
+   },
+   "parcial": {
+    "n": 5,
+    "esperanza_R": -0.667,
+    "total_R": -3.33,
+    "winrate_%": 20.0,
+    "profit_factor": 0.28,
+    "drawdown_R": 3.49,
+    "minutos_mediana": 58,
+    "minutos_media": 71
+   }
+  },
+  "GBP/AUD": {
+   "vwap": {
+    "n": 3,
+    "esperanza_R": 0.113,
+    "total_R": 0.34,
+    "winrate_%": 66.7,
+    "profit_factor": 1.29,
+    "drawdown_R": 1.18,
+    "minutos_mediana": 65,
+    "minutos_media": 79
+   },
+   "banda": {
+    "n": 3,
+    "esperanza_R": -0.197,
+    "total_R": -0.59,
+    "winrate_%": 33.3,
+    "profit_factor": 0.75,
+    "drawdown_R": 2.34,
+    "minutos_mediana": 156,
+    "minutos_media": 145
+   },
+   "parcial": {
+    "n": 3,
+    "esperanza_R": -0.042,
+    "total_R": -0.13,
+    "winrate_%": 33.3,
+    "profit_factor": 0.91,
+    "drawdown_R": 1.4,
+    "minutos_mediana": 156,
+    "minutos_media": 145
+   }
+  },
+  "GBP/CAD": {
+   "vwap": {
+    "n": 4,
+    "esperanza_R": 0.143,
+    "total_R": 0.57,
+    "winrate_%": 75.0,
+    "profit_factor": 1.48,
+    "drawdown_R": 1.19,
+    "minutos_mediana": 31.0,
+    "minutos_media": 30.75
+   },
+   "banda": {
+    "n": 4,
+    "esperanza_R": 0.864,
+    "total_R": 3.46,
+    "winrate_%": 75.0,
+    "profit_factor": 3.89,
+    "drawdown_R": 1.19,
+    "minutos_mediana": 37.0,
+    "minutos_media": 40.25
+   },
+   "parcial": {
+    "n": 4,
+    "esperanza_R": 0.504,
+    "total_R": 2.01,
+    "winrate_%": 75.0,
+    "profit_factor": 2.69,
+    "drawdown_R": 1.19,
+    "minutos_mediana": 37.0,
+    "minutos_media": 40.25
+   }
+  },
+  "GBP/JPY": {
+   "vwap": {
+    "n": 7,
+    "esperanza_R": 0.459,
+    "total_R": 3.21,
+    "winrate_%": 85.7,
+    "profit_factor": 3.71,
+    "drawdown_R": 1.19,
+    "minutos_mediana": 9,
+    "minutos_media": 23.286
+   },
+   "banda": {
+    "n": 7,
+    "esperanza_R": 0.43,
+    "total_R": 3.01,
+    "winrate_%": 57.1,
+    "profit_factor": 1.85,
+    "drawdown_R": 2.38,
+    "minutos_mediana": 47,
+    "minutos_media": 56.143
+   },
+   "parcial": {
+    "n": 7,
+    "esperanza_R": 0.444,
+    "total_R": 3.11,
+    "winrate_%": 57.1,
+    "profit_factor": 2.67,
+    "drawdown_R": 1.52,
+    "minutos_mediana": 47,
+    "minutos_media": 56.143
+   }
+  },
+  "AUD/JPY": {
+   "vwap": {
+    "n": 3,
+    "esperanza_R": 0.735,
+    "total_R": 2.2,
+    "winrate_%": 100.0,
+    "profit_factor": null,
+    "drawdown_R": 0.0,
+    "minutos_mediana": 48,
+    "minutos_media": 59.333
+   },
+   "banda": {
+    "n": 3,
+    "esperanza_R": 1.613,
+    "total_R": 4.84,
+    "winrate_%": 100.0,
+    "profit_factor": null,
+    "drawdown_R": 0.0,
+    "minutos_mediana": 88,
+    "minutos_media": 108.667
+   },
+   "parcial": {
+    "n": 3,
+    "esperanza_R": 1.174,
+    "total_R": 3.52,
+    "winrate_%": 100.0,
+    "profit_factor": null,
+    "drawdown_R": 0.0,
+    "minutos_mediana": 88,
+    "minutos_media": 108.667
+   }
+  }
+ },
+ "umbrales_calidad": {
+  "t_A_max_min": 48,
+  "t_B_max_min": 87,
+  "mae_A_max_dev": 0.26,
+  "mae_B_max_dev": 0.8,
+  "rango_A_min_dev": 1.78
+ },
+ "notas_propuestas": {
+  "A": 2,
+  "B": 5,
+  "B-": 8,
+  "C": 13
+ },
+ "motivos_largo": {
+  "banda_opuesta": 12,
+  "fin_dia": 1,
+  "stop": 13,
+  "timeout": 2
+ },
+ "operaciones": [
+  {
+   "id": "GBP/AUD|BANDA+1|2026-12-14T05:35:00+00:00|VENTA",
+   "fecha_hora_cet": "2026-12-14 06:35",
+   "instrumento": "GBP/AUD",
+   "nivel": "BANDA+1",
+   "direccion": "VENTA",
+   "dev_pips": 15.5,
+   "spread_pips": 2.5,
+   "completa": false,
+   "llega_vwap": true,
+   "t_banda_vwap": 65,
+   "t_vwap_banda": null,
+   "t_total": null,
+   "motivo_largo": "stop",
+   "rango_pips": null,
+   "rango_dev": null,
+   "mae_pips": 16.6,
+   "mae_dev": 1.07,
+   "recruza_vwap": true,
+   "salida_vwap": {
+    "R": 0.725,
+    "minutos": 65,
+    "motivo": "vwap"
+   },
+   "salida_banda": {
+    "R": -1.162,
+    "minutos": 169,
+    "motivo": "stop"
+   },
+   "salida_parcial": {
+    "R": -0.219,
+    "minutos": 169,
+    "motivo": "parcial+stop"
+   },
+   "nota_propuesta": "B-"
+  },
+  {
+   "id": "AUD/JPY|BANDA+1|2026-12-14T06:48:00+00:00|VENTA",
+   "fecha_hora_cet": "2026-12-14 07:48",
+   "instrumento": "AUD/JPY",
+   "nivel": "BANDA+1",
+   "direccion": "VENTA",
+   "dev_pips": 9.8,
+   "spread_pips": 1.8,
+   "completa": true,
+   "llega_vwap": true,
+   "t_banda_vwap": 32,
+   "t_vwap_banda": 38,
+   "t_total": 70,
+   "motivo_largo": "banda_opuesta",
+   "rango_pips": 18.1,
+   "rango_dev": 1.86,
+   "mae_pips": 3.1,
+   "mae_dev": 0.32,
+   "recruza_vwap": false,
+   "salida_vwap": {
+    "R": 0.687,
+    "minutos": 32,
+    "motivo": "vwap"
+   },
+   "salida_banda": {
+    "R": 1.671,
+    "minutos": 70,
+    "motivo": "banda_opuesta"
+   },
+   "salida_parcial": {
+    "R": 1.179,
+    "minutos": 70,
+    "motivo": "parcial+banda_opuesta"
+   },
+   "nota_propuesta": "B"
+  },
+  {
+   "id": "GBP/JPY|BANDA+1|2026-12-14T07:24:00+00:00|VENTA",
+   "fecha_hora_cet": "2026-12-14 08:24",
+   "instrumento": "GBP/JPY",
+   "nivel": "BANDA+1",
+   "direccion": "VENTA",
+   "dev_pips": 11.3,
+   "spread_pips": 2.0,
+   "completa": true,
+   "llega_vwap": true,
+   "t_banda_vwap": 9,
+   "t_vwap_banda": 19,
+   "t_total": 28,
+   "motivo_largo": "banda_opuesta",
+   "rango_pips": 21.8,
+   "rango_dev": 1.93,
+   "mae_pips": 0.1,
+   "mae_dev": 0.01,
+   "recruza_vwap": true,
+   "salida_vwap": {
+    "R": 0.937,
+    "minutos": 9,
+    "motivo": "vwap"
+   },
+   "salida_banda": {
+    "R": 1.75,
+    "minutos": 28,
+    "motivo": "banda_opuesta"
+   },
+   "salida_parcial": {
+    "R": 1.344,
+    "minutos": 28,
+    "motivo": "parcial+banda_opuesta"
+   },
+   "nota_propuesta": "A"
+  },
+  {
+   "id": "EUR/AUD|BANDA+1|2026-12-14T07:26:00+00:00|VENTA",
+   "fecha_hora_cet": "2026-12-14 08:26",
+   "instrumento": "EUR/AUD",
+   "nivel": "BANDA+1",
+   "direccion": "VENTA",
+   "dev_pips": 12.0,
+   "spread_pips": 2.0,
+   "completa": false,
+   "llega_vwap": false,
+   "t_banda_vwap": null,
+   "t_vwap_banda": null,
+   "t_total": null,
+   "motivo_largo": "stop",
+   "rango_pips": null,
+   "rango_dev": null,
+   "mae_pips": 13.9,
+   "mae_dev": 1.16,
+   "recruza_vwap": false,
+   "salida_vwap": {
+    "R": -1.167,
+    "minutos": 58,
+    "motivo": "stop"
+   },
+   "salida_banda": {
+    "R": -1.167,
+    "minutos": 58,
+    "motivo": "stop"
+   },
+   "salida_parcial": {
+    "R": -1.167,
+    "minutos": 58,
+    "motivo": "stop"
+   },
+   "nota_propuesta": "C"
+  },
+  {
+   "id": "GBP/JPY|BANDA-1|2026-12-14T07:54:00+00:00|COMPRA",
+   "fecha_hora_cet": "2026-12-14 08:54",
+   "instrumento": "GBP/JPY",
+   "nivel": "BANDA-1",
+   "direccion": "COMPRA",
+   "dev_pips": 11.0,
+   "spread_pips": 2.0,
+   "completa": true,
+   "llega_vwap": true,
+   "t_banda_vwap": 9,
+   "t_vwap_banda": 38,
+   "t_total": 47,
+   "motivo_largo": "banda_opuesta",
+   "rango_pips": 19.0,
+   "rango_dev": 1.72,
+   "mae_pips": 7.0,
+   "mae_dev": 0.63,
+   "recruza_vwap": true,
+   "salida_vwap": {
+    "R": 1.161,
+    "minutos": 9,
+    "motivo": "vwap"
+   },
+   "salida_banda": {
+    "R": 1.542,
+    "minutos": 47,
+    "motivo": "banda_opuesta"
+   },
+   "salida_parcial": {
+    "R": 1.351,
+    "minutos": 47,
+    "motivo": "parcial+banda_opuesta"
+   },
+   "nota_propuesta": "B"
+  },
+  {
+   "id": "AUD/JPY|BANDA-1|2026-12-14T08:02:00+00:00|COMPRA",
+   "fecha_hora_cet": "2026-12-14 09:02",
+   "instrumento": "AUD/JPY",
+   "nivel": "BANDA-1",
+   "direccion": "COMPRA",
+   "dev_pips": 9.3,
+   "spread_pips": 1.8,
+   "completa": true,
+   "llega_vwap": true,
+   "t_banda_vwap": 98,
+   "t_vwap_banda": 70,
+   "t_total": 168,
+   "motivo_largo": "banda_opuesta",
+   "rango_pips": 16.2,
+   "rango_dev": 1.74,
+   "mae_pips": 6.6,
+   "mae_dev": 0.71,
+   "recruza_vwap": true,
+   "salida_vwap": {
+    "R": 0.624,
+    "minutos": 98,
+    "motivo": "vwap"
+   },
+   "salida_banda": {
+    "R": 1.549,
+    "minutos": 168,
+    "motivo": "banda_opuesta"
+   },
+   "salida_parcial": {
+    "R": 1.086,
+    "minutos": 168,
+    "motivo": "parcial+banda_opuesta"
+   },
+   "nota_propuesta": "B-"
+  },
+  {
+   "id": "GBP/JPY|BANDA+1|2026-12-14T08:44:00+00:00|VENTA",
+   "fecha_hora_cet": "2026-12-14 09:44",
+   "instrumento": "GBP/JPY",
+   "nivel": "BANDA+1",
+   "direccion": "VENTA",
+   "dev_pips": 10.6,
+   "spread_pips": 2.0,
+   "completa": false,
+   "llega_vwap": true,
+   "t_banda_vwap": 8,
+   "t_vwap_banda": null,
+   "t_total": null,
+   "motivo_largo": "stop",
+   "rango_pips": null,
+   "rango_dev": null,
+   "mae_pips": 10.7,
+   "mae_dev": 1.01,
+   "recruza_vwap": true,
+   "salida_vwap": {
+    "R": 0.52,
+    "minutos": 8,
+    "motivo": "vwap"
+   },
+   "salida_banda": {
+    "R": -1.189,
+    "minutos": 73,
+    "motivo": "stop"
+   },
+   "salida_parcial": {
+    "R": -0.335,
+    "minutos": 73,
+    "motivo": "parcial+stop"
+   },
+   "nota_propuesta": "B-"
+  },
+  {
+   "id": "GBP/AUD|BANDA+1|2026-12-14T08:50:00+00:00|VENTA",
+   "fecha_hora_cet": "2026-12-14 09:50",
+   "instrumento": "GBP/AUD",
+   "nivel": "BANDA+1",
+   "direccion": "VENTA",
+   "dev_pips": 13.9,
+   "spread_pips": 2.5,
+   "completa": false,
+   "llega_vwap": false,
+   "t_banda_vwap": null,
+   "t_vwap_banda": null,
+   "t_total": null,
+   "motivo_largo": "stop",
+   "rango_pips": null,
+   "rango_dev": null,
+   "mae_pips": 13.9,
+   "mae_dev": 1.0,
+   "recruza_vwap": false,
+   "salida_vwap": {
+    "R": -1.18,
+    "minutos": 156,
+    "motivo": "stop"
+   },
+   "salida_banda": {
+    "R": -1.18,
+    "minutos": 156,
+    "motivo": "stop"
+   },
+   "salida_parcial": {
+    "R": -1.18,
+    "minutos": 156,
+    "motivo": "stop"
+   },
+   "nota_propuesta": "C"
+  },
+  {
+   "id": "EUR/AUD|BANDA+1|2026-12-14T08:53:00+00:00|VENTA",
+   "fecha_hora_cet": "2026-12-14 09:53",
+   "instrumento": "EUR/AUD",
+   "nivel": "BANDA+1",
+   "direccion": "VENTA",
+   "dev_pips": 12.3,
+   "spread_pips": 2.0,
+   "completa": false,
+   "llega_vwap": false,
+   "t_banda_vwap": null,
+   "t_vwap_banda": null,
+   "t_total": null,
+   "motivo_largo": "stop",
+   "rango_pips": null,
+   "rango_dev": null,
+   "mae_pips": 13.0,
+   "mae_dev": 1.06,
+   "recruza_vwap": false,
+   "salida_vwap": {
+    "R": -1.162,
+    "minutos": 30,
+    "motivo": "stop"
+   },
+   "salida_banda": {
+    "R": -1.162,
+    "minutos": 30,
+    "motivo": "stop"
+   },
+   "salida_parcial": {
+    "R": -1.162,
+    "minutos": 30,
+    "motivo": "stop"
+   },
+   "nota_propuesta": "C"
+  },
+  {
+   "id": "EUR/AUD|BANDA+1|2026-12-14T09:31:00+00:00|VENTA",
+   "fecha_hora_cet": "2026-12-14 10:31",
+   "instrumento": "EUR/AUD",
+   "nivel": "BANDA+1",
+   "direccion": "VENTA",
+   "dev_pips": 12.3,
+   "spread_pips": 2.0,
+   "completa": false,
+   "llega_vwap": false,
+   "t_banda_vwap": null,
+   "t_vwap_banda": null,
+   "t_total": null,
+   "motivo_largo": "stop",
+   "rango_pips": null,
+   "rango_dev": null,
+   "mae_pips": 12.9,
+   "mae_dev": 1.04,
+   "recruza_vwap": false,
+   "salida_vwap": {
+    "R": -1.162,
+    "minutos": 128,
+    "motivo": "stop"
+   },
+   "salida_banda": {
+    "R": -1.162,
+    "minutos": 128,
+    "motivo": "stop"
+   },
+   "salida_parcial": {
+    "R": -1.162,
+    "minutos": 128,
+    "motivo": "stop"
+   },
+   "nota_propuesta": "C"
+  },
+  {
+   "id": "GBP/JPY|BANDA+1|2026-12-14T10:29:00+00:00|VENTA",
+   "fecha_hora_cet": "2026-12-14 11:29",
+   "instrumento": "GBP/JPY",
+   "nivel": "BANDA+1",
+   "direccion": "VENTA",
+   "dev_pips": 10.6,
+   "spread_pips": 2.0,
+   "completa": false,
+   "llega_vwap": false,
+   "t_banda_vwap": null,
+   "t_vwap_banda": null,
+   "t_total": null,
+   "motivo_largo": "stop",
+   "rango_pips": null,
+   "rango_dev": null,
+   "mae_pips": 11.6,
+   "mae_dev": 1.09,
+   "recruza_vwap": false,
+   "salida_vwap": {
+    "R": -1.188,
+    "minutos": 12,
+    "motivo": "stop"
+   },
+   "salida_banda": {
+    "R": -1.188,
+    "minutos": 12,
+    "motivo": "stop"
+   },
+   "salida_parcial": {
+    "R": -1.188,
+    "minutos": 12,
+    "motivo": "stop"
+   },
+   "nota_propuesta": "C"
+  },
+  {
+   "id": "GBP/USD|BANDA-1|2026-12-14T10:44:00+00:00|COMPRA",
+   "fecha_hora_cet": "2026-12-14 11:44",
+   "instrumento": "GBP/USD",
+   "nivel": "BANDA-1",
+   "direccion": "COMPRA",
+   "dev_pips": 12.3,
+   "spread_pips": 1.2,
+   "completa": false,
+   "llega_vwap": false,
+   "t_banda_vwap": null,
+   "t_vwap_banda": null,
+   "t_total": null,
+   "motivo_largo": "stop",
+   "rango_pips": null,
+   "rango_dev": null,
+   "mae_pips": 14.1,
+   "mae_dev": 1.15,
+   "recruza_vwap": false,
+   "salida_vwap": {
+    "R": -1.098,
+    "minutos": 38,
+    "motivo": "stop"
+   },
+   "salida_banda": {
+    "R": -1.098,
+    "minutos": 38,
+    "motivo": "stop"
+   },
+   "salida_parcial": {
+    "R": -1.098,
+    "minutos": 38,
+    "motivo": "stop"
+   },
+   "nota_propuesta": "C"
+  },
+  {
+   "id": "GBP/CAD|BANDA-1|2026-12-14T11:18:00+00:00|COMPRA",
+   "fecha_hora_cet": "2026-12-14 12:18",
+   "instrumento": "GBP/CAD",
+   "nivel": "BANDA-1",
+   "direccion": "COMPRA",
+   "dev_pips": 12.9,
+   "spread_pips": 2.5,
+   "completa": false,
+   "llega_vwap": false,
+   "t_banda_vwap": null,
+   "t_vwap_banda": null,
+   "t_total": null,
+   "motivo_largo": "stop",
+   "rango_pips": null,
+   "rango_dev": null,
+   "mae_pips": 13.3,
+   "mae_dev": 1.03,
+   "recruza_vwap": false,
+   "salida_vwap": {
+    "R": -1.194,
+    "minutos": 18,
+    "motivo": "stop"
+   },
+   "salida_banda": {
+    "R": -1.194,
+    "minutos": 18,
+    "motivo": "stop"
+   },
+   "salida_parcial": {
+    "R": -1.194,
+    "minutos": 18,
+    "motivo": "stop"
+   },
+   "nota_propuesta": "C"
+  },
+  {
+   "id": "GBP/JPY|BANDA+1|2026-12-14T11:36:00+00:00|VENTA",
+   "fecha_hora_cet": "2026-12-14 12:36",
+   "instrumento": "GBP/JPY",
+   "nivel": "BANDA+1",
+   "direccion": "VENTA",
+   "dev_pips": 11.8,
+   "spread_pips": 2.0,
+   "completa": true,
+   "llega_vwap": true,
+   "t_banda_vwap": 9,
+   "t_vwap_banda": 12,
+   "t_total": 21,
+   "motivo_largo": "banda_opuesta",
+   "rango_pips": 21.2,
+   "rango_dev": 1.8,
+   "mae_pips": 1.0,
+   "mae_dev": 0.08,
+   "recruza_vwap": false,
+   "salida_vwap": {
+    "R": 0.654,
+    "minutos": 9,
+    "motivo": "vwap"
+   },
+   "salida_banda": {
+    "R": 1.631,
+    "minutos": 21,
+    "motivo": "banda_opuesta"
+   },
+   "salida_parcial": {
+    "R": 1.142,
+    "minutos": 21,
+    "motivo": "parcial+banda_opuesta"
+   },
+   "nota_propuesta": "A"
+  },
+  {
+   "id": "GBP/JPY|BANDA-1|2026-12-14T11:59:00+00:00|COMPRA",
+   "fecha_hora_cet": "2026-12-14 12:59",
+   "instrumento": "GBP/JPY",
+   "nivel": "BANDA-1",
+   "direccion": "COMPRA",
+   "dev_pips": 11.6,
+   "spread_pips": 2.0,
+   "completa": false,
+   "llega_vwap": true,
+   "t_banda_vwap": 111,
+   "t_vwap_banda": null,
+   "t_total": null,
+   "motivo_largo": "stop",
+   "rango_pips": null,
+   "rango_dev": null,
+   "mae_pips": 13.5,
+   "mae_dev": 1.16,
+   "recruza_vwap": true,
+   "salida_vwap": {
+    "R": 0.49,
+    "minutos": 111,
+    "motivo": "vwap"
+   },
+   "salida_banda": {
+    "R": -1.172,
+    "minutos": 152,
+    "motivo": "stop"
+   },
+   "salida_parcial": {
+    "R": -0.341,
+    "minutos": 152,
+    "motivo": "parcial+stop"
+   },
+   "nota_propuesta": "B-"
+  },
+  {
+   "id": "USD/CHF|BANDA+1|2026-12-14T12:49:00+00:00|VENTA",
+   "fecha_hora_cet": "2026-12-14 13:49",
+   "instrumento": "USD/CHF",
+   "nivel": "BANDA+1",
+   "direccion": "VENTA",
+   "dev_pips": 8.1,
+   "spread_pips": 1.2,
+   "completa": false,
+   "llega_vwap": false,
+   "t_banda_vwap": null,
+   "t_vwap_banda": null,
+   "t_total": null,
+   "motivo_largo": "stop",
+   "rango_pips": null,
+   "rango_dev": null,
+   "mae_pips": 8.6,
+   "mae_dev": 1.06,
+   "recruza_vwap": false,
+   "salida_vwap": {
+    "R": -1.147,
+    "minutos": 16,
+    "motivo": "stop"
+   },
+   "salida_banda": {
+    "R": -1.147,
+    "minutos": 16,
+    "motivo": "stop"
+   },
+   "salida_parcial": {
+    "R": -1.147,
+    "minutos": 16,
+    "motivo": "stop"
+   },
+   "nota_propuesta": "C"
+  },
+  {
+   "id": "EUR/USD|BANDA-1|2026-12-14T13:52:00+00:00|COMPRA",
+   "fecha_hora_cet": "2026-12-14 14:52",
+   "instrumento": "EUR/USD",
+   "nivel": "BANDA-1",
+   "direccion": "COMPRA",
+   "dev_pips": 12.0,
+   "spread_pips": 1.0,
+   "completa": false,
+   "llega_vwap": false,
+   "t_banda_vwap": null,
+   "t_vwap_banda": null,
+   "t_total": null,
+   "motivo_largo": "stop",
+   "rango_pips": null,
+   "rango_dev": null,
+   "mae_pips": 12.6,
+   "mae_dev": 1.05,
+   "recruza_vwap": false,
+   "salida_vwap": {
+    "R": -1.083,
+    "minutos": 52,
+    "motivo": "stop"
+   },
+   "salida_banda": {
+    "R": -1.083,
+    "minutos": 52,
+    "motivo": "stop"
+   },
+   "salida_parcial": {
+    "R": -1.083,
+    "minutos": 52,
+    "motivo": "stop"
+   },
+   "nota_propuesta": "C"
+  },
+  {
+   "id": "USD/JPY|BANDA+1|2026-12-14T13:52:00+00:00|VENTA",
+   "fecha_hora_cet": "2026-12-14 14:52",
+   "instrumento": "USD/JPY",
+   "nivel": "BANDA+1",
+   "direccion": "VENTA",
+   "dev_pips": 22.3,
+   "spread_pips": 1.0,
+   "completa": false,
+   "llega_vwap": false,
+   "t_banda_vwap": null,
+   "t_vwap_banda": null,
+   "t_total": null,
+   "motivo_largo": "timeout",
+   "rango_pips": null,
+   "rango_dev": null,
+   "mae_pips": 11.4,
+   "mae_dev": 0.51,
+   "recruza_vwap": false,
+   "salida_vwap": {
+    "R": 0.274,
+    "minutos": 240,
+    "motivo": "timeout"
+   },
+   "salida_banda": {
+    "R": 0.274,
+    "minutos": 240,
+    "motivo": "timeout"
+   },
+   "salida_parcial": {
+    "R": 0.274,
+    "minutos": 240,
+    "motivo": "timeout"
+   },
+   "nota_propuesta": "C"
+  },
+  {
+   "id": "GBP/CAD|BANDA+1|2026-12-14T13:52:00+00:00|VENTA",
+   "fecha_hora_cet": "2026-12-14 14:52",
+   "instrumento": "GBP/CAD",
+   "nivel": "BANDA+1",
+   "direccion": "VENTA",
+   "dev_pips": 13.3,
+   "spread_pips": 2.5,
+   "completa": true,
+   "llega_vwap": true,
+   "t_banda_vwap": 44,
+   "t_vwap_banda": 4,
+   "t_total": 48,
+   "motivo_largo": "banda_opuesta",
+   "rango_pips": 25.9,
+   "rango_dev": 1.95,
+   "mae_pips": 10.8,
+   "mae_dev": 0.81,
+   "recruza_vwap": false,
+   "salida_vwap": {
+    "R": 1.023,
+    "minutos": 44,
+    "motivo": "vwap"
+   },
+   "salida_banda": {
+    "R": 1.76,
+    "minutos": 48,
+    "motivo": "banda_opuesta"
+   },
+   "salida_parcial": {
+    "R": 1.391,
+    "minutos": 48,
+    "motivo": "parcial+banda_opuesta"
+   },
+   "nota_propuesta": "B-"
+  },
+  {
+   "id": "GBP/CAD|BANDA-1|2026-12-14T14:44:00+00:00|COMPRA",
+   "fecha_hora_cet": "2026-12-14 15:44",
+   "instrumento": "GBP/CAD",
+   "nivel": "BANDA-1",
+   "direccion": "COMPRA",
+   "dev_pips": 13.3,
+   "spread_pips": 2.5,
+   "completa": true,
+   "llega_vwap": true,
+   "t_banda_vwap": 6,
+   "t_vwap_banda": 20,
+   "t_total": 26,
+   "motivo_largo": "banda_opuesta",
+   "rango_pips": 18.3,
+   "rango_dev": 1.38,
+   "mae_pips": 3.1,
+   "mae_dev": 0.23,
+   "recruza_vwap": false,
+   "salida_vwap": {
+    "R": 0.166,
+    "minutos": 6,
+    "motivo": "vwap"
+   },
+   "salida_banda": {
+    "R": 1.191,
+    "minutos": 26,
+    "motivo": "banda_opuesta"
+   },
+   "salida_parcial": {
+    "R": 0.678,
+    "minutos": 26,
+    "motivo": "parcial+banda_opuesta"
+   },
+   "nota_propuesta": "B"
+  },
+  {
+   "id": "GBP/CAD|BANDA+1|2026-12-14T15:51:00+00:00|VENTA",
+   "fecha_hora_cet": "2026-12-14 16:51",
+   "instrumento": "GBP/CAD",
+   "nivel": "BANDA+1",
+   "direccion": "VENTA",
+   "dev_pips": 12.6,
+   "spread_pips": 2.5,
+   "completa": true,
+   "llega_vwap": true,
+   "t_banda_vwap": 55,
+   "t_vwap_banda": 14,
+   "t_total": 69,
+   "motivo_largo": "banda_opuesta",
+   "rango_pips": 23.9,
+   "rango_dev": 1.9,
+   "mae_pips": 11.3,
+   "mae_dev": 0.9,
+   "recruza_vwap": false,
+   "salida_vwap": {
+    "R": 0.579,
+    "minutos": 55,
+    "motivo": "vwap"
+   },
+   "salida_banda": {
+    "R": 1.698,
+    "minutos": 69,
+    "motivo": "banda_opuesta"
+   },
+   "salida_parcial": {
+    "R": 1.139,
+    "minutos": 69,
+    "motivo": "parcial+banda_opuesta"
+   },
+   "nota_propuesta": "B-"
+  },
+  {
+   "id": "USD/CAD|BANDA+1|2026-12-14T17:14:00+00:00|VENTA",
+   "fecha_hora_cet": "2026-12-14 18:14",
+   "instrumento": "USD/CAD",
+   "nivel": "BANDA+1",
+   "direccion": "VENTA",
+   "dev_pips": 21.1,
+   "spread_pips": 1.5,
+   "completa": false,
+   "llega_vwap": false,
+   "t_banda_vwap": null,
+   "t_vwap_banda": null,
+   "t_total": null,
+   "motivo_largo": "timeout",
+   "rango_pips": null,
+   "rango_dev": null,
+   "mae_pips": 9.1,
+   "mae_dev": 0.43,
+   "recruza_vwap": false,
+   "salida_vwap": {
+    "R": 0.052,
+    "minutos": 240,
+    "motivo": "timeout"
+   },
+   "salida_banda": {
+    "R": 0.052,
+    "minutos": 240,
+    "motivo": "timeout"
+   },
+   "salida_parcial": {
+    "R": 0.052,
+    "minutos": 240,
+    "motivo": "timeout"
+   },
+   "nota_propuesta": "C"
+  },
+  {
+   "id": "USD/CHF|BANDA+1|2026-12-14T20:30:00+00:00|VENTA",
+   "fecha_hora_cet": "2026-12-14 21:30",
+   "instrumento": "USD/CHF",
+   "nivel": "BANDA+1",
+   "direccion": "VENTA",
+   "dev_pips": 13.3,
+   "spread_pips": 1.2,
+   "completa": false,
+   "llega_vwap": false,
+   "t_banda_vwap": null,
+   "t_vwap_banda": null,
+   "t_total": null,
+   "motivo_largo": "fin_dia",
+   "rango_pips": null,
+   "rango_dev": null,
+   "mae_pips": 3.9,
+   "mae_dev": 0.29,
+   "recruza_vwap": false,
+   "salida_vwap": {
+    "R": 0.0,
+    "minutos": 128,
+    "motivo": "fin_dia"
+   },
+   "salida_banda": {
+    "R": 0.0,
+    "minutos": 128,
+    "motivo": "fin_dia"
+   },
+   "salida_parcial": {
+    "R": 0.0,
+    "minutos": 128,
+    "motivo": "fin_dia"
+   },
+   "nota_propuesta": "C"
+  },
+  {
+   "id": "AUD/JPY|BANDA+1|2026-12-15T08:09:00+00:00|VENTA",
+   "fecha_hora_cet": "2026-12-15 09:09",
+   "instrumento": "AUD/JPY",
+   "nivel": "BANDA+1",
+   "direccion": "VENTA",
+   "dev_pips": 10.3,
+   "spread_pips": 1.8,
+   "completa": true,
+   "llega_vwap": true,
+   "t_banda_vwap": 48,
+   "t_vwap_banda": 40,
+   "t_total": 88,
+   "motivo_largo": "banda_opuesta",
+   "rango_pips": 18.5,
+   "rango_dev": 1.79,
+   "mae_pips": 3.0,
+   "mae_dev": 0.29,
+   "recruza_vwap": false,
+   "salida_vwap": {
+    "R": 0.893,
+    "minutos": 48,
+    "motivo": "vwap"
+   },
+   "salida_banda": {
+    "R": 1.62,
+    "minutos": 88,
+    "motivo": "banda_opuesta"
+   },
+   "salida_parcial": {
+    "R": 1.256,
+    "minutos": 88,
+    "motivo": "parcial+banda_opuesta"
+   },
+   "nota_propuesta": "B-"
+  },
+  {
+   "id": "EUR/AUD|BANDA-1|2026-12-15T08:18:00+00:00|COMPRA",
+   "fecha_hora_cet": "2026-12-15 09:18",
+   "instrumento": "EUR/AUD",
+   "nivel": "BANDA-1",
+   "direccion": "COMPRA",
+   "dev_pips": 16.2,
+   "spread_pips": 2.0,
+   "completa": true,
+   "llega_vwap": true,
+   "t_banda_vwap": 13,
+   "t_vwap_banda": 74,
+   "t_total": 87,
+   "motivo_largo": "banda_opuesta",
+   "rango_pips": 30.8,
+   "rango_dev": 1.9,
+   "mae_pips": 0.2,
+   "mae_dev": 0.01,
+   "recruza_vwap": false,
+   "salida_vwap": {
+    "R": 0.802,
+    "minutos": 13,
+    "motivo": "vwap"
+   },
+   "salida_banda": {
+    "R": 1.778,
+    "minutos": 87,
+    "motivo": "banda_opuesta"
+   },
+   "salida_parcial": {
+    "R": 1.29,
+    "minutos": 87,
+    "motivo": "parcial+banda_opuesta"
+   },
+   "nota_propuesta": "B"
+  },
+  {
+   "id": "GBP/AUD|BANDA-1|2026-12-15T08:18:00+00:00|COMPRA",
+   "fecha_hora_cet": "2026-12-15 09:18",
+   "instrumento": "GBP/AUD",
+   "nivel": "BANDA-1",
+   "direccion": "COMPRA",
+   "dev_pips": 22.8,
+   "spread_pips": 2.5,
+   "completa": true,
+   "llega_vwap": true,
+   "t_banda_vwap": 16,
+   "t_vwap_banda": 94,
+   "t_total": 110,
+   "motivo_largo": "banda_opuesta",
+   "rango_pips": 42.4,
+   "rango_dev": 1.86,
+   "mae_pips": 0.3,
+   "mae_dev": 0.01,
+   "recruza_vwap": true,
+   "salida_vwap": {
+    "R": 0.795,
+    "minutos": 16,
+    "motivo": "vwap"
+   },
+   "salida_banda": {
+    "R": 1.752,
+    "minutos": 110,
+    "motivo": "banda_opuesta"
+   },
+   "salida_parcial": {
+    "R": 1.273,
+    "minutos": 110,
+    "motivo": "parcial+banda_opuesta"
+   },
+   "nota_propuesta": "B-"
+  },
+  {
+   "id": "EUR/AUD|BANDA+1|2026-12-15T09:47:00+00:00|VENTA",
+   "fecha_hora_cet": "2026-12-15 10:47",
+   "instrumento": "EUR/AUD",
+   "nivel": "BANDA+1",
+   "direccion": "VENTA",
+   "dev_pips": 15.0,
+   "spread_pips": 2.0,
+   "completa": false,
+   "llega_vwap": false,
+   "t_banda_vwap": null,
+   "t_vwap_banda": null,
+   "t_total": null,
+   "motivo_largo": "stop",
+   "rango_pips": null,
+   "rango_dev": null,
+   "mae_pips": 16.2,
+   "mae_dev": 1.08,
+   "recruza_vwap": false,
+   "salida_vwap": {
+    "R": -1.133,
+    "minutos": 52,
+    "motivo": "stop"
+   },
+   "salida_banda": {
+    "R": -1.133,
+    "minutos": 52,
+    "motivo": "stop"
+   },
+   "salida_parcial": {
+    "R": -1.133,
+    "minutos": 52,
+    "motivo": "stop"
+   },
+   "nota_propuesta": "C"
+  },
+  {
+   "id": "GBP/JPY|BANDA+1|2026-12-15T10:29:00+00:00|VENTA",
+   "fecha_hora_cet": "2026-12-15 11:29",
+   "instrumento": "GBP/JPY",
+   "nivel": "BANDA+1",
+   "direccion": "VENTA",
+   "dev_pips": 10.2,
+   "spread_pips": 2.0,
+   "completa": true,
+   "llega_vwap": true,
+   "t_banda_vwap": 5,
+   "t_vwap_banda": 55,
+   "t_total": 60,
+   "motivo_largo": "banda_opuesta",
+   "rango_pips": 18.6,
+   "rango_dev": 1.83,
+   "mae_pips": 0.3,
+   "mae_dev": 0.03,
+   "recruza_vwap": false,
+   "salida_vwap": {
+    "R": 0.64,
+    "minutos": 5,
+    "motivo": "vwap"
+   },
+   "salida_banda": {
+    "R": 1.634,
+    "minutos": 60,
+    "motivo": "banda_opuesta"
+   },
+   "salida_parcial": {
+    "R": 1.137,
+    "minutos": 60,
+    "motivo": "parcial+banda_opuesta"
+   },
+   "nota_propuesta": "B"
+  }
+ ]
+}
