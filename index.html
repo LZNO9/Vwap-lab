@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>VWAP Lab — Laboratorio de cruces VWAP</title>
+<meta name="description" content="Analiza el registro de cruces VWAP y bandas ±1,00: calidad A/B/C, ranking por instrumento y nivel, mapa de calor por hora y filtro de ruido con datos.">
+<link rel="stylesheet" href="css/styles.css?v=1?v=1">
+</head>
+<body>
+<div class="layout">
+  <aside class="sidebar">
+    <div class="brand">
+      <svg class="logo" viewBox="0 0 40 40" aria-hidden="true"><rect x="4" y="10" width="6" height="16" rx="2" fill="#00e887"/><rect x="17" y="6" width="6" height="20" rx="2" fill="#ff3b5c"/><rect x="30" y="12" width="6" height="14" rx="2" fill="#22d3ee"/><path d="M2 30 C12 22, 26 34, 38 18" stroke="#7c6cff" stroke-width="2.5" fill="none" stroke-linecap="round"/></svg>
+      <div><h1>VWAP Lab</h1><p>Cruces, bandas y ruido</p></div>
+    </div>
+    <nav class="nav" id="nav">
+      <button data-view="resumen" class="active">Resumen</button>
+      <button data-view="ranking">Ranking</button>
+      <button data-view="horas">Mapa de calor</button>
+      <button data-view="evolucion">Evolución</button>
+      <button data-view="filtro">Filtro de ruido</button>
+    </nav>
+    <p class="privacy">Tus datos se quedan en tu navegador. Sin cuentas, sin servidor.</p>
+  </aside>
+
+  <main class="main">
+    <section class="card import-card" id="dropZone">
+      <h2>Importa tu registro de cruces</h2>
+      <p>Arrastra aquí el CSV de tus alertas VWAP spot (<code>registro_operaciones_vwap_spot.csv</code>) o elige el archivo. También acepta variantes con columnas equivalentes en español o inglés.</p>
+      <div class="row">
+        <label class="btn primary">📂 Elegir archivo CSV<input type="file" id="fileInput" accept=".csv,text/csv" hidden></label>
+        <button class="btn" id="btnExample">Cargar datos de ejemplo</button>
+        <button class="btn" id="btnExport">Exportar resumen</button>
+        <button class="btn danger" id="btnClear">Borrar datos</button>
+      </div>
+      <p class="muted" id="importStatus">Sin datos todavía. Carga el ejemplo para ver cómo funciona.</p>
+    </section>
+
+    <section id="view-resumen" class="view active">
+      <div class="kpis" id="kpis"></div>
+      <div class="grid2">
+        <div class="card"><h3>Calidad de los cruces</h3><canvas id="chartQuality" height="220"></canvas><p class="muted">A = llegó al VWAP rápido y limpio · B = intermedio · C = lento o con excursión adversa. PENDIENTE aún sin veredicto.</p></div>
+        <div class="card"><h3>Por nivel y dirección</h3><div id="levelTable"></div></div>
+      </div>
+    </section>
+
+    <section id="view-ranking" class="view">
+      <div class="card"><h3>Ranking por instrumento</h3><p class="muted">Ordenado por % de calidad A. Muestra mínima para fiarse: 30 cruces.</p><div id="instrumentTable"></div></div>
+      <div class="card"><h3>Ranking por nivel</h3><div id="levelRankTable"></div></div>
+    </section>
+
+    <section id="view-horas" class="view">
+      <div class="card"><h3>Mapa de calor por hora del día (CET)</h3><p class="muted">Cada celda: cruces en esa hora y % de calidad A. Verde neón = mucha calidad A; rojo = ruido.</p><div id="heatmap" class="heatmap"></div><div id="hourTable"></div></div>
+    </section>
+
+    <section id="view-evolucion" class="view">
+      <div class="card"><h3>Evolución diaria</h3><canvas id="chartDaily" height="260"></canvas><div id="dailyTable"></div></div>
+    </section>
+
+    <section id="view-filtro" class="view">
+      <div class="card"><h3>Filtro de ruido recomendado</h3>
+        <p class="muted">Combinaciones instrumento + nivel + franja horaria que concentran calidad A, con muestra mínima de 15 cruces. Es una lectura de tus datos, no una recomendación de operar.</p>
+        <div id="filterBox"></div>
+      </div>
+    </section>
+
+    <footer class="muted">VWAP Lab · Hecho para analizar tus alertas, no para dar señales. Los cruces registrados no son operaciones reales.</footer>
+  </main>
+</div>
+<script src="js/stats.js?v=1?v=1"></script>
+<script src="js/importer.js?v=1?v=1"></script>
+<script src="js/charts.js?v=1?v=1"></script>
+<script src="js/app.js?v=1?v=1"></script>
+</body>
+</html>
